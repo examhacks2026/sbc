@@ -1,0 +1,16 @@
+6_a_social_engineering_toolkit
+
+1. sudo setoolkit
+2. Type y to agree.
+3. Choose 1) Social-Engineering Attacks.
+4. Choose 2) Website Attack Vectors.
+5. Choose 3) Credential Harvester Attack Method.
+6. Choose 2) Site Cloner.
+7. Enter the Kali IP, for example 10.10.50.200.
+8. Enter the lab login URL to clone.
+9. Open http://10.10.50.200 on the victim VM.
+10. Enter test credentials.
+11. Check the Kali terminal for the captured username and password.
+12. Note the redirect to the legitimate site.
+
+If port 80 is busy: sudo systemctl stop apache2

@@ -1,0 +1,20 @@
+2_c_censorship_tools
+
+Alkasir
+1. Download and install Alkasir.
+2. Add a proxy or tunnel endpoint.
+3. Enable the connection.
+4. Open a blocked test page.
+5. Note the connection status and proxy mode.
+
+Tails OS
+1. Download the Tails ISO and signature from https://tails.net.
+2. Verify: gpg --verify tails-amd64-*.img.sig tails-amd64-*.img
+3. Write the image to a USB drive with balenaEtcher or dd.
+   sudo dd if=tails-amd64-*.img of=/dev/sdX bs=16M status=progress
+4. Boot the test machine from the USB drive.
+5. Choose the default settings at the welcome screen.
+6. Connect to the network.
+7. Open Applications > Tor Browser.
+8. Visit a test page.
+9. Shut down Tails.

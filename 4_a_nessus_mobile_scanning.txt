@@ -1,0 +1,17 @@
+4_a_nessus_mobile_scanning
+
+1. Install and activate Nessus Manager.
+2. Open https://localhost:8834.
+3. Go to Settings > Mobile Devices.
+4. Add the MDM or Active Directory connection.
+5. Enter the server address, username, password, domain, and port.
+6. Click Test.
+7. Create a new scan with the Mobile Device Scan template.
+8. Name the scan SBC Mobile Scan.
+9. Select the MDM/Active Directory source as the target.
+10. Enable the mobile plugins.
+11. Launch the scan.
+12. Review missing patches, weak passcodes, root/jailbreak, unencrypted storage, and non-compliant devices.
+13. Export the report as PDF.
+
+If Nessus Manager or an MDM is unavailable, scan a lab phone by IP with Nessus Essentials and note the limited results.

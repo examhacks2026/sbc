@@ -1,0 +1,15 @@
+5_d_omnipeek
+
+1. Open Omnipeek.
+2. Choose New Capture.
+3. Select the lab adapter.
+4. Start the capture.
+5. Generate traffic with ping or a web request.
+6. Stop the capture.
+7. Open Packets and inspect a frame.
+8. Open Protocols and note the distribution.
+9. Open Nodes and note hosts and conversations.
+10. Open Expert and note warnings.
+11. Open Graphs and note throughput.
+12. Filter by host or protocol.
+13. Save the capture and export a report.

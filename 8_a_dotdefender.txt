@@ -1,0 +1,24 @@
+8_a_dotdefender
+
+1. Install dotDefender on IIS or Apache.
+2. Open the management console.
+3. Open Website Security Profiles.
+4. Select the site.
+5. Choose Default Security Profile or create a profile.
+6. Enable SQL injection, XSS, command injection, path traversal, and file inclusion rules.
+7. Set the action to Log first, then Block.
+8. Add the lab URL/domain.
+9. Save the profile.
+10. Test a normal request: curl "http://10.10.50.211/index.php?id=1"
+11. Test an injection-like request: curl "http://10.10.50.211/index.php?id=1%27%20OR%20%271%27=%271"
+12. Open Logs / Events.
+13. Note timestamp, source IP, URL, matched rule, and action.
+14. Export the log.
+
+Alternative
+1. sudo apt install -y libapache2-mod-security2
+2. sudo a2enmod security2
+3. sudo systemctl restart apache2
+4. Enable the OWASP Core Rule Set.
+5. Repeat the two curl requests.
+6. Check /var/log/apache2/error.log or /var/log/modsec_audit.log.

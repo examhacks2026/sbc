@@ -1,0 +1,79 @@
+1_a_footprinting_reconnaissance
+
+Recon-ng
+1. sudo apt install -y recon-ng
+2. recon-ng
+3. show modules
+4. search netcraft
+5. marketplace install recon/domains-hosts/netcraft
+6. modules load recon/domains-hosts/netcraft
+7. options set SOURCE example.com
+8. run
+9. show hosts
+Older Recon-ng: use recon/domain-hosts/Netcraft, set source example.com, run.
+
+FOCA
+1. Open FOCA.
+2. Project > New Project.
+3. Enter project name, domain (example.com), output folder, and date.
+4. Select search engines and file extensions.
+5. Click Search All.
+6. Select a file > Download > Extract Metadata.
+7. Note username, creation date, modification date, software, and paths.
+
+Windows command line
+1. ping example.com
+2. ping example.com -f -l 1500
+3. Repeat with 1400, 1300, and 1200.
+4. tracert example.com
+5. nslookup
+6. server 8.8.8.8
+7. set type=any
+8. example.com
+9. ls -d example.com
+10. On Kali: dig example.com axfr @8.8.8.8
+
+HTTrack
+1. Open WinHTTrack.
+2. Click Next.
+3. Enter project name Testing_Project.
+4. Click Set Options > Scan Rules.
+5. Enter http://example.com.
+6. Click Next until download starts.
+7. Click Browse Mirrored Website.
+8. Compare with the original site.
+Command line: httrack "http://example.com" -O "$HOME/example_mirror" -v
+
+Metasploit
+1. sudo msfdb init
+2. msfconsole
+3. db_status
+4. workspace -a sbc_lab
+5. db_nmap -sV -O 10.10.50.0/24
+6. hosts
+7. services
+8. use auxiliary/scanner/smb/smb_version
+9. set RHOSTS 10.10.50.0/24
+10. run
+11. hosts
+
+WHOIS
+1. whois example.com
+2. Or open https://www.whois.com and search example.com.
+3. Note registrant, organisation, country, name servers, IP, ASN, and status.
+SmartWhois: enter the domain or IP, query, and note organisation, network, and country.
+
+eMailTrackerPro
+1. Open the email and copy its full headers.
+   Gmail: More > Show original.
+   Outlook: File > Properties > Internet headers.
+2. Open eMailTrackerPro.
+3. Click Trace Headers / Trace email address.
+4. Paste the headers and click OK.
+5. Open Trace Reports.
+
+Mobile apps
+1. Install Fing, Network Scanner, Network Discovery, and PortDroid.
+2. Connect the phone to the lab Wi-Fi.
+3. Run a LAN scan in each app.
+4. Note devices, IPs, MAC addresses, vendors, and open ports.

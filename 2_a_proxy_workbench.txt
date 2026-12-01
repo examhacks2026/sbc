@@ -1,0 +1,14 @@
+2_a_proxy_workbench
+
+1. Install and open Proxy Workbench.
+2. Note the listening port shown in the window.
+3. Open the browser proxy settings.
+4. Set Address to 127.0.0.1 and Port to the Proxy Workbench port.
+5. Click Start or Listen in Proxy Workbench.
+6. Browse to http://example.com.
+7. Observe the request line, headers, response headers, and body.
+8. Click File > Save / Save Session.
+9. Stop the proxy.
+10. Restore the browser's direct connection.
+
+Alternative: use Burp Suite or OWASP ZAP as the local proxy and save the HTTP history.

@@ -1,0 +1,20 @@
+6_c_burp_suite
+
+1. Open Burp Suite Community Edition.
+2. Choose Temporary project > Use Burp defaults.
+3. Go to Proxy > Options and confirm 127.0.0.1:8080.
+4. Set the browser proxy to 127.0.0.1:8080.
+5. Browse to http://burp and download the CA certificate.
+6. Import the certificate into the browser/OS trusted root store.
+7. Turn Intercept is on under Proxy > Intercept.
+8. Open the lab login page.
+9. Submit the login form.
+10. Inspect the request: request line, Host, Cookie, and body.
+11. Change a parameter.
+12. Click Forward.
+13. Observe the response in the browser.
+14. Turn Intercept off.
+15. Open Proxy > HTTP history.
+16. Right-click a request > Send to Repeater.
+17. Modify the request in Repeater and click Send.
+18. Compare the responses.

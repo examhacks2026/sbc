@@ -1,0 +1,36 @@
+2_b_network_discovery
+
+SolarWinds Network Topology Mapper
+1. Install NTM.
+2. Click New Scan.
+3. Enter 10.10.50.0/24.
+4. Add SNMP credentials.
+5. Select ICMP, SNMP, WMI, and ARP.
+6. Run discovery.
+7. Review nodes, links, device types, and status.
+8. Export the map as PDF.
+
+OpManager
+1. Install OpManager.
+2. Open http://<server>:8060.
+3. Add 10.10.50.0/24 as a discovery range.
+4. Provide SNMP/WMI credentials.
+5. Start discovery.
+6. Open Maps > Network Maps.
+7. Check Alarms and Performance.
+
+NetworkView
+1. Install NetworkView.
+2. Choose File > Discover.
+3. Enter the subnet.
+4. Select ICMP, SNMP, DNS, NetBIOS, and LLDP.
+5. Run discovery.
+6. Switch between logical and physical views.
+7. Note devices and links.
+
+LANState Pro
+1. Install LANState Pro.
+2. Add 10.10.50.0/24 in discovery settings.
+3. Start discovery.
+4. Review the map and monitored services.
+5. Right-click a host for properties, shares, or remote management.

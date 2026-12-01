@@ -1,0 +1,15 @@
+7_b_droidsheep
+
+1. Use an Android test device on a lab Wi-Fi access point.
+2. Install the DroidSheep APK.
+3. Enable Install from unknown sources.
+4. Open DroidSheep.
+5. Grant root or packet-capture permission.
+6. Start the capture.
+7. Log in to a local HTTP test application from another lab device.
+8. Note the sessions listed by DroidSheep.
+9. Select a session and note the cookie/session ID.
+10. Open the session and confirm it is hijacked.
+11. Stop the capture.
+
+If DroidSheep does not run on modern Android, capture the same HTTP cookie in Wireshark.

@@ -1,0 +1,13 @@
+2_d_mobile_scanning
+
+1. Connect the Android phone to the lab Wi-Fi.
+2. Install Fing, Network Scanner, Network Discovery, and PortDroid.
+3. Grant the network/location permission.
+4. Start a LAN scan in each app.
+5. Note each device's IP, MAC address, vendor, hostname, and open ports.
+6. Export or screenshot the results.
+
+Fing: open the network and tap Scan.
+Network Scanner: enter the subnet and start the scan.
+Network Discovery: start discovery and open a device.
+PortDroid: open Port Scan, enter the target IP and port range, then run.

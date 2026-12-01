@@ -1,0 +1,57 @@
+3_a_enumeration
+
+Nmap
+1. sudo nmap -sS -sV 10.10.50.202
+2. sudo nmap -O 10.10.50.202
+3. sudo nmap -sS -sV -O -p- --script default 10.10.50.202
+4. sudo nmap -sU -p 53,67,68,69,123,161 10.10.50.202
+5. sudo nmap -sU -p 137 --script nbstat 10.10.50.202
+6. Note open ports, service versions, OS guess, NetBIOS name, workgroup, and users.
+
+NetBIOS
+1. sudo apt install -y nbtscan
+2. sudo nbtscan 10.10.50.0/24
+3. On Windows: nbtstat -A 10.10.50.202
+4. Note computer name, domain/workgroup, and service suffixes.
+
+SuperScan
+1. Run SuperScan as Administrator.
+2. Enter the start and end IP addresses.
+3. Select the ports or choose All ports.
+4. Click Scan.
+5. Note live hosts, open ports, and hostnames.
+
+Hyena
+1. Run Hyena as Administrator.
+2. Choose File > Add Computer or Add Domain.
+3. Enter the lab computer/IP or domain.
+4. Expand Shares, Users, Groups, Sessions, and Open Files.
+5. Note shares, accounts, and logged-on users.
+
+SoftPerfect Network Scanner
+1. Run it as Administrator.
+2. Enter 10.10.50.1-254.
+3. Enable Ping, Port scan, Shared folders, and SNMP.
+4. Click Start Scanning.
+5. Note hosts, MAC addresses, open ports, shares, and device details.
+
+OpUtils
+1. Open the OpUtils web console.
+2. Add 10.10.50.0/24 under IP Address Manager > Discovery.
+3. Provide SNMP credentials.
+4. Run discovery.
+5. Open Switch Port Mapper and IP Address Manager.
+6. Note IP-to-port mappings and unused addresses.
+
+SolarWinds Engineer's Toolset
+1. Open the Toolset launcher.
+2. Use IP Network Browser to scan the subnet with SNMP.
+3. Use Ping Sweep, Port Scanner, DNS Audit, and MAC Address Discovery.
+4. Note devices, ports, and DNS results.
+
+Wireshark
+1. Start a capture on the lab interface.
+2. Run the NetBIOS/SMB enumeration command.
+3. Filter: nbns || nbss || smb || smb2
+4. Inspect the query names, host announcements, and SMB negotiation.
+5. Save the capture as enumeration.pcapng.

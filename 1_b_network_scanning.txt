@@ -1,0 +1,62 @@
+1_b_network_scanning
+
+Hping3
+1. sudo apt install -y hping3
+2. sudo hping3 -A 192.168.0.1 -c 4
+3. sudo hping3 -8 1-600 -S 10.10.50.202
+4. sudo hping3 -F -P -U 10.10.50.202 -c 4
+5. Note ports replying with flags=SA (open) or flags=RA (closed).
+
+Advanced IP Scanner
+1. Install Advanced IP Scanner.
+2. Enter the range 10.10.50.1-254.
+3. Click Scan.
+4. Note computers, IPs, MAC addresses, manufacturers, and shared folders.
+5. Use Tools to open HTTP, HTTPS, FTP, or shared folders.
+
+Angry IP Scanner
+1. Install Angry IP Scanner and Java if prompted.
+2. Enter the range 10.10.50.0 to 10.10.50.255.
+3. Open Preferences > Ports and add 22, 80, 443, 445, 3389.
+4. Click Start.
+5. Note live hosts, ping time, and open ports.
+
+Masscan
+1. sudo apt install -y masscan
+2. sudo masscan -p22,80,445 192.168.1.0/24 --rate=1000
+3. Note each open port and host.
+
+NEET
+1. sudo neet
+2. Select the interface.
+3. Select the target range.
+4. Select the scan modules.
+5. Review services and reported vulnerabilities.
+If NEET is unavailable: sudo nmap -sS -sV -O 10.10.50.0/24
+
+CurrPorts
+1. Run cports.exe as Administrator.
+2. Start the HTTP Trojan or lab server.
+3. Refresh CurrPorts and find the new process.
+4. Note process, protocol, local/remote IP and port, and state.
+5. Right-click the process > Properties.
+6. Connect from the client VM.
+7. Right-click the connection > Close Selected TCP Connections.
+8. Retry the connection and confirm it fails.
+
+Colasoft Packet Builder
+1. Open Colasoft Packet Builder.
+2. Click Add.
+3. Select ARP, IP, TCP, or UDP.
+4. Edit source/destination addresses, ports, flags, and payload.
+5. Select the network adapter.
+6. Click Send.
+7. Capture the packet in Wireshark.
+
+The Dude
+1. Install The Dude.
+2. Choose Network > Discover.
+3. Enter 10.10.50.0/24 and the SNMP community string.
+4. Run discovery.
+5. Review the network map and monitored services.
+6. Add any missing device with Add Device.

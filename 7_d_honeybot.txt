@@ -1,0 +1,18 @@
+7_d_honeybot
+
+1. Install HoneyBOT.
+2. Start HoneyBOT.
+3. Note the default open ports.
+4. Add or remove ports: 21, 23, 80, 445.
+5. Click Start.
+6. From another lab VM: nc 10.10.50.202 21
+7. From another lab VM: curl http://10.10.50.202/
+8. Watch HoneyBOT record the source IP, port, timestamp, and payload.
+9. Export the log.
+10. Click Stop.
+
+PacketTotal helpers
+1. python capture-and-analyze.py --seconds 60 --interface eth0 --analyze
+2. python capture-and-analyze.py --list-interfaces
+3. python capture-and-analyze.py --list-pcaps
+4. python capture-and-analyze.py --export-pcaps

@@ -1,0 +1,31 @@
+7_e_web_server_protection
+
+ID Server
+1. Open ID Server.
+2. Enter the lab web server URL or IP.
+3. Click Query the Server.
+4. Wait for the result.
+5. Copy the domain name, open ports, server type/version, OS, and banners.
+6. Compare with nmap -sV.
+
+MBSA
+1. Install Microsoft Baseline Security Analyzer.
+2. Open MBSA.
+3. Choose Scan a computer.
+4. Enter the computer name or IP, or use localhost.
+5. Select Windows updates, weak passwords, IIS, SQL Server, and other Microsoft products.
+6. Click Start Scan.
+7. Review Security Update Scan Results.
+8. Review Administrative Vulnerabilities.
+9. Review System Information, IIS, SQL Server, and Desktop Application results.
+10. Install missing updates and fix misconfigurations.
+
+Syhunt Hybrid
+1. Open Syhunt Hybrid.
+2. Choose Dynamic Scanning.
+3. Enter the lab URL or IP.
+4. Start the scan.
+5. Open the findings list.
+6. Click a vulnerability.
+7. Note description, affected URL/parameter, evidence, and solution.
+8. Export the report.

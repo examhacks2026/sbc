@@ -1,0 +1,95 @@
+4_b_system_hacking
+
+WinRTGen
+1. Open WinRTGen.
+2. Click Add Table.
+3. Set Hash, Min/Max length, Charset, Index, Reduce, table name, and folder.
+4. Click Benchmarks.
+5. Click OK.
+6. Select the table and click OK to start.
+7. Wait for the .rt table to finish.
+8. Use it with: rcrack <tables> -h <hash>
+
+PWDump
+1. Open an elevated Command Prompt.
+2. Run: PwDump7.exe
+3. Save output: PwDump7.exe > C:\hashes.txt
+4. Note the User:LM_HASH:NTLM_HASH lines.
+5. Save registry hives:
+   reg save hklm\sam C:\sam /y
+   reg save hklm\system C:\system /y
+6. Extract offline: impacket-secretsdump -sam sam -system system LOCAL
+
+Ophcrack
+1. Download the Ophcrack Live CD.
+2. Write the ISO to a USB drive with Rufus or balenaEtcher.
+3. Boot the locked lab VM from the USB drive.
+4. Choose the automatic option.
+5. Wait for Ophcrack to find the SAM file.
+6. Note the password in the NT Pwd column.
+7. Shut down, remove the USB drive, and boot Windows.
+
+FlexiSPY
+1. Use a test Android phone that you own.
+2. Install the FlexiSPY client using the vendor's licensed instructions.
+3. Grant the requested permissions.
+4. Log in to the vendor portal.
+5. Review calls, SMS, messages, locations, and recordings.
+6. Uninstall the client and revoke device-admin permissions.
+Do not install this on another person's phone.
+
+NTFS Alternate Data Streams
+1. Open an elevated Command Prompt.
+2. echo "this is file no 1" > file_1.txt
+3. echo "this is a hidden file inside file_1.txt" > file_1.txt:secret.txt
+4. notepad file_1.txt:secret.txt
+5. dir /r file_1.txt
+6. copy /b Trojan.exe note.txt:Trojan.exe
+7. mklink game.exe note.txt:Trojan.exe
+8. game.exe
+9. del file_1.txt:secret.txt
+10. Use streams.exe -s C:\test to list streams and streams.exe -d to delete.
+
+ADS Spy
+1. Run ADS Spy as Administrator.
+2. Choose Scan Specific Folder.
+3. Select the folder containing file_1.txt.
+4. Click Scan the system for ADS.
+5. Note entries such as Testfile.txt:hidden.txt.
+6. Select the stream and click Remove.
+7. Re-scan to confirm it is gone.
+
+Snow
+1. Create Hello.txt.
+2. Open Command Prompt in the Snow folder.
+3. snow -C -m "text to be hidden" -p "password123" Hello.txt HelloWorld.txt
+4. Open HelloWorld.txt; the visible text is unchanged.
+5. Recover: snow -C -p "password123" HelloWorld.txt
+
+QuickStego
+1. Open QuickStego.
+2. Open a cover image.
+3. Enter the secret text or load a text file.
+4. Click Hide Text.
+5. Click Save Image.
+6. Open the stego image.
+7. Click Get Text.
+8. Compare the original and stego images.
+
+Audit Policies
+1. auditpol /?
+2. auditpol /set /category:"System","Account Logon" /success:enable /failure:enable
+3. auditpol /get /category:"Account Logon","System"
+4. auditpol /clear
+5. Press Y to confirm.
+6. auditpol /get /category:"Account Logon","System"
+
+Clearing Logs
+1. Open Event Viewer (eventvwr.msc).
+2. Expand Windows Logs.
+3. Right-click Security or System > Clear Log.
+4. Choose Save and Clear or Clear.
+5. Repeat for the other logs.
+6. On Linux: ls -l /var/log
+7. sudo mv /var/log/syslog /var/log/syslog.bak
+8. sudo mv /var/log/auth.log /var/log/auth.log.bak

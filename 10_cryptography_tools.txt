@@ -1,0 +1,74 @@
+10_cryptography_tools
+
+HashCalc
+1. Open HashCalc.
+2. Set Data Format to Text String.
+3. Enter IPSpecialist...
+4. Select MD5.
+5. Click Calculate.
+6. Note: a535590bec93526944bd4b94822a7625
+7. Change the text to IPspecialist...
+8. Click Calculate.
+9. Note: 997bd71ad0158de71f6e97a57261b9a7
+10. Set Data Format to File.
+11. Select hash_test.txt.
+12. Select MD5 and click Calculate.
+13. Change one character in the file, save, and calculate again.
+14. Compare the two hashes.
+
+Command line
+1. certutil -hashfile hash_test.txt MD5
+2. Get-FileHash hash_test.txt -Algorithm MD5
+3. printf '%s' 'IPSpecialist...' | md5sum
+4. printf '%s' 'IPspecialist...' | md5sum
+
+Advanced Encryption Package
+1. Open AEP.
+2. Select the file.
+3. Set a password.
+4. Select AES-256.
+5. Click Encrypt.
+6. Save the encrypted file.
+7. Copy it to another lab PC.
+8. Open it with AEP.
+9. Enter the password.
+10. Click Decrypt.
+11. Compare the original and recovered files.
+12. Get-FileHash original.txt -Algorithm SHA256
+13. Get-FileHash recovered.txt -Algorithm SHA256
+
+TrueCrypt / VeraCrypt
+1. Open VeraCrypt or TrueCrypt.
+2. Click Create Volume.
+3. Choose Create an encrypted file container.
+4. Choose Standard volume.
+5. Click Select File and name it holiday.hc.
+6. Choose algorithms or keep the defaults.
+7. Set the size to 100 MB.
+8. Set a 20+ character password.
+9. Move the mouse to collect entropy.
+10. Click Format.
+11. Select the volume and choose a drive letter.
+12. Click Mount and enter the password.
+13. Copy a test file into the mounted volume.
+14. Dismount.
+15. Remount and open the test file.
+
+CrypTool
+1. Open CrypTool.
+2. Open the Caesar cipher.
+3. Enter SECURITY.
+4. Set the shift to 3.
+5. Encrypt and note VHFXULWB.
+6. Decrypt it back.
+7. Try the Vigenere cipher with KEY.
+8. Open AES or DES.
+9. Enter a key and plaintext.
+10. Encrypt and decrypt.
+11. Open Hash.
+12. Enter IPSpecialist...
+13. Calculate MD5 and SHA-256.
+14. Open RSA.
+15. Generate a key pair.
+16. Encrypt a short message with the public key.
+17. Decrypt with the private key.

@@ -1,0 +1,28 @@
+5_b_mac_spoofing
+
+1. Install SMAC.
+2. Open SMAC 2.0.
+3. Uncheck Show only active hardware.
+4. Select the adapter.
+5. Note the current MAC address.
+6. Click Random or enter a new MAC address.
+7. Select a manufacturer if required.
+8. Open Options and check Automatically Restart Adapter.
+9. Click Update MAC Address.
+10. Verify with: ipconfig /all
+11. Verify with: getmac /v
+12. Test with ping.
+13. Restore the original MAC and click Update MAC Address.
+
+Windows alternative
+1. Device Manager > Network adapters.
+2. Right-click the adapter > Properties > Advanced.
+3. Select Network Address.
+4. Enter a 12-digit MAC address.
+5. Disable and re-enable the adapter.
+
+Linux
+1. sudo ip link set dev eth0 down
+2. sudo ip link set dev eth0 address 02:11:22:33:44:55
+3. sudo ip link set dev eth0 up
+4. ip link show eth0

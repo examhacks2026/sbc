@@ -1,0 +1,33 @@
+7_c_firewalls
+
+ZoneAlarm
+1. Install ZoneAlarm.
+2. Open the ZoneAlarm client.
+3. Check the main status bar.
+4. Open Antivirus & Firewall.
+5. Set the Public zone to block unsolicited inbound traffic.
+6. Set the Private/trusted zone for lab sharing.
+7. Open Application Control.
+8. Review which programs can access the network.
+9. Click Fix Now if the status shows At Risk.
+
+Firewall Analyzer
+1. Install ManageEngine Firewall Analyzer.
+2. Add the firewall as a device.
+3. Enter vendor, IP address, and SNMP or syslog credentials.
+4. Enable syslog or SNMP logging on the firewall.
+5. Let logs collect.
+6. Open Reports.
+7. Review allowed/denied traffic, top sources/destinations, attacked ports, and bandwidth.
+8. Export the report.
+
+Comodo Firewall
+1. Install Comodo Internet Security.
+2. Open Tasks > Firewall Tasks.
+3. Use Stealth Ports.
+4. Use Define a New Trusted Application.
+5. Use View Active Connections.
+6. Use Block All Traffic to test.
+7. Open Settings > Firewall.
+8. Review application rules, global rules, port sets, and custom rules.
+9. Test a browser and a local server.

@@ -1,0 +1,15 @@
+5_c_capsa
+
+1. Open Capsa.
+2. On the Start Page, select the NIC in the Capture panel.
+3. Select a Network Profile (for example LAN).
+4. Select Full Analysis in the Analysis Profile panel.
+5. Click Run.
+6. Browse or ping a lab host.
+7. Click Stop.
+8. Open Dashboard and note top talkers.
+9. Open Packets and inspect a frame.
+10. Open Protocols and note the protocol distribution.
+11. Open Endpoints and Matrix.
+12. Filter by host or protocol.
+13. Save the project or export the capture.

@@ -1,0 +1,24 @@
+7_a_owasp_zap
+
+1. Open ZAP.
+2. Click the Quick Start tab.
+3. Click Automated Scan.
+4. Enter http://10.10.50.211/.
+5. Select traditional spider and/or ajax spider.
+6. Click Attack.
+7. Wait for the spider and active scan to finish.
+8. Open Alerts.
+9. Review High, Medium, Low, and Informational findings.
+10. Open one alert and note the request/response evidence and solution.
+11. Click Report > Generate HTML Report.
+
+Manual scan
+1. Set the browser proxy to 127.0.0.1:8080.
+2. Install the ZAP CA certificate from http://zap.
+3. Browse the application.
+4. Open Sites and expand the site tree.
+5. Right-click a request > Attack > Active Scan.
+6. Use History to inspect requests and responses.
+
+Command line
+zap.sh -cmd -quickurl http://10.10.50.211/ -quickout zap_report.html

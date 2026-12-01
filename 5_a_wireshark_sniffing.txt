@@ -1,0 +1,30 @@
+5_a_wireshark_sniffing
+
+1. Open Wireshark.
+2. Select the active network adapter.
+3. Click Start.
+4. Browse to http://example.com.
+5. Let the capture run for a minute.
+6. Click Stop.
+7. In the filter bar, type http and press Enter.
+8. Select a GET request.
+9. Expand Hypertext Transfer Protocol.
+10. Note Host, User-Agent, Accept, Cookie, and Referer.
+11. Select the HTTP/1.1 200 OK response.
+12. Note Cache-Control, Content-Type, Content-Length, Server, and Set-Cookie.
+13. Right-click a packet > Follow > TCP Stream.
+14. Save the capture as practical5_http.pcapng.
+
+Filters
+http
+dns
+tcp
+arp
+ip.addr == 10.10.50.202
+tcp.port == 80
+http.request.method == "GET"
+
+tshark
+1. tshark -D
+2. sudo tshark -i 1 -f "tcp port 80" -a duration:60 -w practical5.pcapng
+3. tshark -r practical5.pcapng -Y "http.request" -T fields -e ip.src -e ip.dst -e http.host -e http.request.uri
